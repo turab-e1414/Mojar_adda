@@ -47,7 +47,26 @@ nav.scrolled{background:rgba(12,10,8,.92);backdrop-filter:blur(14px);border-bott
   background:radial-gradient(circle at 50% 35%,rgba(212,175,55,.16),transparent 55%),linear-gradient(180deg,#0c0a08,#17120b 60%,#0c0a08)}
 .hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(212,175,55,.12) 1px,transparent 1px);background-size:34px 34px;opacity:.5}
 .hero-in{position:relative;z-index:2;padding-top:60px}
-.hero-logo{width:170px;height:170px;border-radius:50%;object-fit:cover;object-position:50% 50%  center; transform:translate(-4px,-5px);border:2px solid var(--gold);box-shadow:0 0 50px rgba(212,175,55,.35);margin:0 auto 28px;display:block;background:#fff}
+.hero-logo-wrap{
+  width:170px;
+  height:170px;
+  border-radius:50%;
+  overflow:hidden;
+  border:1px solid rgba(234,211,184,.65);
+  box-shadow:0 12px 38px rgba(0,0,0,.35);
+  margin:0 auto 28px;
+}
+
+.hero-logo{
+  width:100%;
+  height:120%;
+  max-width:100%;
+  object-fit:cover;
+  object-position:55% center;
+  display:block;
+  position:relative;
+  top:-18%;
+}
 .eyebrow{letter-spacing:.5em;text-transform:uppercase;font-size:.75rem;color:var(--gold);margin-bottom:26px}
 .hero h1{font-family:'Hind Siliguri',sans-serif;font-size:clamp(3.6rem,11vw,8rem);line-height:1.05;font-weight:700;
   background:linear-gradient(180deg,var(--gold-soft),var(--gold) 55%,#8a6d17);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -186,7 +205,7 @@ footer p{color:var(--muted);font-size:.8rem;letter-spacing:.2em;text-transform:u
   .feat-grid{grid-template-columns:repeat(2,1fr)}
   .combo-grid,.team-grid,.order-grid,.contact-list{grid-template-columns:1fr}
   .gallery-grid{grid-template-columns:repeat(2,1fr)}
-  .hero-logo{width:130px;height:130px}
+  .hero-logo-wrap{width:130px;height:130px}
   .visit-box{padding:44px 22px}
   section{padding:80px 0}
 }
@@ -345,7 +364,9 @@ footer{border-color:var(--line)}
 
 <header class="hero" id="home">
   <div class="container hero-in">
-    <img src="https://raw.githubusercontent.com/turab-e1414/Mojar_adda/main/main_logo.jpeg" alt="মজার আড্ডা logo" class="hero-logo">
+      <div class="hero-logo-wrap">
+     <img src="https://raw.githubusercontent.com/turab-e1414/Mojar_adda/main/main_logo.jpeg" alt="মজার আড্ডা logo" class="hero-logo">
+      </div>
     <p class="eyebrow">Street Food Cart · Raipur</p>
     <h1>মজার আড্ডা</h1>
     <h2>Food Cart</h2>
