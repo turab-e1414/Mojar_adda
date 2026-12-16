@@ -151,7 +151,8 @@ nav.scrolled{background:rgba(12,10,8,.92);backdrop-filter:blur(14px);border-bott
 footer{padding:50px 0;text-align:center;border-top:1px solid var(--line)}
 footer .logo{font-size:2rem;display:block;margin-bottom:8px}
 footer p{color:var(--muted);font-size:.8rem;letter-spacing:.2em;text-transform:uppercase}
-.footer-logo{width:90px;height:90px;border-radius:50%;object-fit:cover;object-position:52% center;border:1px solid var(--gold);margin:0 auto 14px;display:block}
+.footer-logo-wrap{width:90px;height:90px;border-radius:50%;overflow:hidden;border:1px solid var(--gold);margin:0 auto 14px}
+.footer-logo{width:100%;height:120%;max-width:100%;object-fit:cover;object-position:55% center;display:block;position:relative;top:-18%}
 
 .cart-fab{position:fixed;right:24px;bottom:24px;z-index:70;width:64px;height:64px;border-radius:50%;background:var(--gold);color:#120e08;display:flex;align-items:center;justify-content:center;border:0;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.5);transition:.3s;font-size:1.7rem}
 .cart-fab:hover{transform:scale(1.08)}
@@ -316,7 +317,7 @@ nav.scrolled{background:rgba(18,14,12,.94)}
   border-radius:8px;
 }
 footer{border-color:var(--line)}
-.footer-logo{border-color:rgba(234,211,184,.65)}
+.footer-logo-wrap{border-color:rgba(234,211,184,.65)}
 .cart-fab{
   background:var(--gold);
   box-shadow:0 10px 28px rgba(0,0,0,.42),0 0 0 6px rgba(198,138,91,.1);
@@ -456,7 +457,7 @@ footer{border-color:var(--line)}
         <span>Head Chef</span>
       </div>
       <div class="person reveal">
-        <div class="frame"><img src="images/chef-sourob.jpg" alt="Sourob, Head Chef"></div>
+        <div class="frame"><img src="https://raw.githubusercontent.com/turab-e1414/Mojar_adda/main/shep2.jpeg" alt="Sourob, Head Chef"></div>
         <h4>Sourob</h4>
         <span> Chef</span>
       </div>
@@ -466,7 +467,7 @@ footer{border-color:var(--line)}
         <span>Proprietor</span>
       </div>
       <div class="person reveal">
-        <div class="frame"><img src="images/owner-Ashif.jpg" alt="Asif Munshi, Proprietor"></div>
+        <div class="frame"><img src="https://raw.githubusercontent.com/turab-e1414/Mojar_adda/main/ashif.jpeg" alt="Asif Munshi, Proprietor"></div>
         <h4>Asif Munshi</h4>
         <span>Proprietor</span>
       </div>
@@ -547,7 +548,9 @@ footer{border-color:var(--line)}
 
 <footer>
   <div class="container">
-    <img src="https://raw.githubusercontent.com/turab-e1414/Mojar_adda/main/main_logo.jpeg" alt="মজার আড্ডা" class="footer-logo">
+    <div class="footer-logo-wrap">
+      <img src="https://raw.githubusercontent.com/turab-e1414/Mojar_adda/main/main_logo.jpeg" alt="মজার আড্ডা" class="footer-logo">
+    </div>
     <span class="logo">মজার আড্ডা</span>
     <p>Good Food · Good Mood</p>
   </div>
