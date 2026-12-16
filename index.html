@@ -107,6 +107,7 @@ nav.scrolled{background:rgba(12,10,8,.92);backdrop-filter:blur(14px);border-bott
 .combo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:40px}
 .combo{position:relative;background:var(--card);border:1px solid var(--gold);padding:0 0 44px;text-align:center;overflow:hidden}
 .combo .slot{aspect-ratio:16/9}
+.combo .slot img{object-position:center 70%}
 .tag{position:absolute;top:18px;left:18px;background:var(--gold);color:#120e08;font-size:.68rem;letter-spacing:.25em;text-transform:uppercase;padding:6px 14px;font-weight:600;z-index:2}
 .combo h4{font-family:'Cormorant Garamond',serif;font-size:2.2rem;margin:30px 0 12px}
 .combo p{color:var(--muted);padding:0 34px;min-height:78px;font-weight:300}
@@ -401,18 +402,19 @@ footer{border-color:var(--line)}
       <h3>Signature Flavours</h3>
       <div class="divider">&#10022;</div>
     </div>
+    <!-- Add each food photo URL in its data-image attribute. -->
     <div class="menu-grid">
-      <article class="item reveal" data-name="Chicken Fry Mini" data-price="40"><div class="slot"></div><div class="item-body"><div><h4>Chicken Fry Mini</h4><small>1 Piece</small></div><div class="price">৳40</div></div></article>
-      <article class="item reveal" data-name="Chicken Fry Big" data-price="80"><div class="slot"></div><div class="item-body"><div><h4>Chicken Fry Big</h4><small>1 Piece</small></div><div class="price">৳80</div></div></article>
-      <article class="item reveal" data-name="French Fries" data-price="80"><div class="slot"></div><div class="item-body"><div><h4>French Fries</h4><small>Crispy &amp; Golden</small></div><div class="price">৳80</div></div></article>
-      <article class="item reveal" data-name="Mini Burger" data-price="60"><div class="slot"></div><div class="item-body"><div><h4>Mini Burger</h4><small>Soft &amp; Juicy</small></div><div class="price">৳60</div></div></article>
-      <article class="item reveal" data-name="Special Burger" data-price="120"><div class="slot"></div><div class="item-body"><div><h4>Special Burger</h4><small>Loaded</small></div><div class="price">৳120</div></div></article>
-      <article class="item reveal" data-name="Pasta" data-price="60"><div class="slot"></div><div class="item-body"><div><h4>Pasta</h4><small>Classic</small></div><div class="price">৳60</div></div></article>
-      <article class="item reveal" data-name="Chicken Special Pasta" data-price="110"><div class="slot"></div><div class="item-body"><div><h4>Chicken Special Pasta</h4><small>Ratio 1:2</small></div><div class="price">৳110</div></div></article>
-      <article class="item reveal" data-name="Chicken Noodles" data-price="60"><div class="slot"></div><div class="item-body"><div><h4>Chicken Noodles</h4><small>Stir Fried</small></div><div class="price">৳60</div></div></article>
-      <article class="item reveal" data-name="Chicken Special Chowmein" data-price="120"><div class="slot"></div><div class="item-body"><div><h4>Chicken Special Chowmein</h4><small>Ratio 1:2</small></div><div class="price">৳120</div></div></article>
-      <article class="item reveal" data-name="Mini Meat Box" data-price="90"><div class="slot"></div><div class="item-body"><div><h4>Mini Meat Box</h4><small>Savoury Bites</small></div><div class="price">৳90</div></div></article>
-      <article class="item reveal" data-name="BBQ Chicken Wings (5 pcs)" data-price="120"><div class="slot"></div><div class="item-body"><div><h4>BBQ Chicken Wings</h4><small>5 Pieces</small></div><div class="price">৳120</div></div></article>
+      <article class="item reveal" data-name="Chicken Fry Mini" data-price="40"><div class="slot" data-image="https://raw.githubusercontent.com/turab-e1414/Mojar_adda/main/mini_bergur.jpeg" data-alt="Chicken Fry Mini"></div><div class="item-body"><div><h4>Chicken Fry Mini</h4><small>1 Piece</small></div><div class="price">৳40</div></div></article>
+      <article class="item reveal" data-name="Chicken Fry Big" data-price="80"><div class="slot" data-image="https://raw.githubusercontent.com/turab-e1414/Mojar_adda/main/big_burger%20.jpeg" data-alt="Chicken Fry Big"></div><div class="item-body"><div><h4>Chicken Fry Big</h4><small>1 Piece</small></div><div class="price">৳80</div></div></article>
+      <article class="item reveal" data-name="French Fries" data-price="80"><div class="slot" data-image="" data-alt="French Fries"></div><div class="item-body"><div><h4>French Fries</h4><small>Crispy &amp; Golden</small></div><div class="price">৳80</div></div></article>
+      <article class="item reveal" data-name="Mini Burger" data-price="60"><div class="slot" data-image="" data-alt="Mini Burger"></div><div class="item-body"><div><h4>Mini Burger</h4><small>Soft &amp; Juicy</small></div><div class="price">৳60</div></div></article>
+      <article class="item reveal" data-name="Special Burger" data-price="120"><div class="slot" data-image="" data-alt="Special Burger"></div><div class="item-body"><div><h4>Special Burger</h4><small>Loaded</small></div><div class="price">৳120</div></div></article>
+      <article class="item reveal" data-name="Pasta" data-price="60"><div class="slot" data-image="" data-alt="Pasta"></div><div class="item-body"><div><h4>Pasta</h4><small>Classic</small></div><div class="price">৳60</div></div></article>
+      <article class="item reveal" data-name="Chicken Special Pasta" data-price="110"><div class="slot" data-image="" data-alt="Chicken Special Pasta"></div><div class="item-body"><div><h4>Chicken Special Pasta</h4><small>Ratio 1:2</small></div><div class="price">৳110</div></div></article>
+      <article class="item reveal" data-name="Chicken Noodles" data-price="60"><div class="slot" data-image="" data-alt="Chicken Noodles"></div><div class="item-body"><div><h4>Chicken Noodles</h4><small>Stir Fried</small></div><div class="price">৳60</div></div></article>
+      <article class="item reveal" data-name="Chicken Special Chowmein" data-price="120"><div class="slot" data-image="" data-alt="Chicken Special Chowmein"></div><div class="item-body"><div><h4>Chicken Special Chowmein</h4><small>Ratio 1:2</small></div><div class="price">৳120</div></div></article>
+      <article class="item reveal" data-name="Mini Meat Box" data-price="90"><div class="slot" data-image="" data-alt="Mini Meat Box"></div><div class="item-body"><div><h4>Mini Meat Box</h4><small>Savoury Bites</small></div><div class="price">৳90</div></div></article>
+      <article class="item reveal" data-name="BBQ Chicken Wings (5 pcs)" data-price="120"><div class="slot" data-image="" data-alt="BBQ Chicken Wings"></div><div class="item-body"><div><h4>BBQ Chicken Wings</h4><small>5 Pieces</small></div><div class="price">৳120</div></div></article>
     </div>
   </div>
 </section>
@@ -427,14 +429,14 @@ footer{border-color:var(--line)}
     <div class="combo-grid">
       <div class="combo reveal" data-name="Chicken Chop Combo" data-price="100">
         <span class="tag">Combo 1</span>
-        <div class="slot"></div>
+        <div class="slot" data-image="https://raw.githubusercontent.com/turab-e1414/Mojar_adda/main/combo_luci.jpeg" data-alt="Chicken Chop Combo"></div>
         <h4>Chicken Chop Combo</h4>
         <p>Chicken Chop + 2 Luchi + Salad</p>
         <div class="big"><sup>Only ৳</sup>100</div>
       </div>
       <div class="combo reveal" data-name="Burger Feast Combo" data-price="199">
         <span class="tag">Combo 2</span>
-        <div class="slot"></div>
+        <div class="slot" data-image="https://raw.githubusercontent.com/turab-e1414/Mojar_adda/main/combo_burger.jpeg" data-alt="Burger Feast Combo"></div>
         <h4>Burger Feast Combo</h4>
         <p>1 Mini Burger + French Fries + Big Chicken Fry + 1 Drink</p>
         <div class="big"><sup>Only ৳</sup>199</div>
@@ -482,13 +484,14 @@ footer{border-color:var(--line)}
       <h3>A Taste Of The Experience</h3>
       <div class="divider">&#10022;</div>
     </div>
+    <!-- Add each gallery photo URL in its data-image attribute. -->
     <div class="gallery-grid">
-      <div class="slot reveal"></div>
-      <div class="slot reveal"></div>
-      <div class="slot reveal"></div>
-      <div class="slot reveal"></div>
-      <div class="slot reveal"></div>
-      <div class="slot reveal"></div>
+      <div class="slot reveal" data-image="https://raw.githubusercontent.com/turab-e1414/Mojar_adda/main/menu_card.jpeg" data-alt="Gallery photo 1"></div>
+      <div class="slot reveal" data-image="https://raw.githubusercontent.com/turab-e1414/Mojar_adda/main/adda_5.jpeg" data-alt="Gallery photo 2"></div>
+      <div class="slot reveal" data-image="https://raw.githubusercontent.com/turab-e1414/Mojar_adda/main/add.jpeg" data-alt="Gallery photo 3"></div>
+      <div class="slot reveal" data-image="https://raw.githubusercontent.com/turab-e1414/Mojar_adda/main/add_2.jpeg" data-alt="Gallery photo 4"></div>
+      <div class="slot reveal" data-image="https://raw.githubusercontent.com/turab-e1414/Mojar_adda/main/add_3.jpeg" data-alt="Gallery photo 5"></div>
+      <div class="slot reveal" data-image="https://raw.githubusercontent.com/turab-e1414/Mojar_adda/main/add_4.jpeg" data-alt="Gallery photo 6"></div>
     </div>
   </div>
 </section>
@@ -700,6 +703,15 @@ function sendOrder(idx){
   const url='https://wa.me/'+OWNERS[idx].num+'?text='+encodeURIComponent(buildMessage());
   window.open(url,'_blank');
 }
+
+document.querySelectorAll('.slot[data-image]').forEach(slot=>{
+  const src=slot.dataset.image.trim();
+  if(!src)return;
+  const img=document.createElement('img');
+  img.src=src;
+  img.alt=slot.dataset.alt;
+  slot.appendChild(img);
+});
 
 document.querySelectorAll('.item').forEach(it=>{
   const b=document.createElement('button');
